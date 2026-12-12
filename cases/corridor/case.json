@@ -1,0 +1,2 @@
+{ "title": "字符地牢", "genre": "first-person dungeon crawl, indoor torch light", "page": "cases/corridor/index.html",
+  "shots": { "wide": "t=3.2", "hero": "t=1.35" }, "area": [21, 15, 25] }

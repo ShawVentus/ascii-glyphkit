@@ -1,0 +1,29 @@
+{
+  "name": "ascii-glyphkit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "glyphkit: render any Three.js scene as ASCII glyphs + workflow, contract tests and three playable cases",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:single": "vite build -c vite.single.config.js",
+    "check:single": "node tools/check-single.mjs",
+    "test": "node --test tests/kit/*.test.mjs cases/*/tests/*.test.mjs",
+    "test:contract": "node tests/contract/run.mjs",
+    "test:cases": "node tools/test-cases.mjs",
+    "test:all": "npm test && npm run test:contract && npm run test:cases && npm run test:fx",
+    "test:mutations": "node tests/mutations.mjs",
+    "style:ref": "node tools/style-ref.mjs",
+    "test:fx": "node tests/fx/run.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

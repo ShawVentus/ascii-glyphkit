@@ -1,0 +1,2 @@
+{ "title": "字符竞技场", "genre": "top-down twin-stick arena shooter", "page": "cases/arena/index.html",
+  "shots": { "wide": "t=2.2", "hero": "t=9.25" }, "area": [0, 0, 20] }

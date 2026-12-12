@@ -1,0 +1,2 @@
+{ "title": "独脚鬼 ASCII 庭院", "genre": "third-person action, open night garden", "page": "cases/dokkaebi/index.html",
+  "shots": { "wide": "t=1&dist=13", "hero": "t=3.2&dist=5.5&yaw=1.0" }, "area": [0, 0, 55] }

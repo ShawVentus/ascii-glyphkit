@@ -1,0 +1,2 @@
+{ "title": "预设展示台", "genre": "preset showcase (not a game): every ground cover, weather and particle fx on one stage", "page": "cases/showcase/index.html",
+  "shots": { "wide": "t=2.2", "hero": "cover=snow&weather=snow&fx=portal&t=3.1" }, "area": [0, 0, 6] }

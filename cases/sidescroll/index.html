@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>字符横版 · 平台跳跃</title><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:"JetBrains Mono","DejaVu Sans Mono",monospace;color:#cfd6ff}
+canvas{display:block;width:100%;height:100%}
+#hud{position:fixed;left:14px;top:12px;font-size:13px;line-height:1.55;text-shadow:0 0 6px rgba(140,170,255,.6);pointer-events:none;white-space:pre}
+#cross{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:#ffd9a0;font-size:16px;pointer-events:none}
+#help{position:fixed;left:0;right:0;bottom:10px;text-align:center;font-size:12px;color:#8d95c0;pointer-events:none}
+body.shot #help,body.shot #hud,body.shot #cross{display:none}
+</style></head>
+<body><canvas id="c" tabindex="0"></canvas><div id="hud"></div>
+<div id="help">A/D 移动 · Shift 跑 · 空格/W 跳 · J 挥砍 · R 下雨 · 收集金币，避开红色尖刺</div>
+<script type="module" src="./main.js"></script></body></html>

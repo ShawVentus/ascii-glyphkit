@@ -1,0 +1,32 @@
+# dependencies and builds
+node_modules/
+dist/
+dist-single/
+.vite/
+.cache/
+
+# test and screenshot output (cases/dokkaebi/shots/ is committed: its README uses it)
+/shots/
+tests/contract/out/
+tests/fx/out/
+cases/*/tests/out/
+test-results/
+playwright-report/
+coverage/
+
+# logs and temp files
+*.log
+npm-debug.log*
+*.tmp
+*.swp
+*~
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local env
+.env
+.env.*

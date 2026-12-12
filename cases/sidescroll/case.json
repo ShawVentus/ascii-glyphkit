@@ -1,0 +1,2 @@
+{ "title": "字符横版", "genre": "side-view platformer (2.5D)", "page": "cases/sidescroll/index.html",
+  "shots": { "wide": "t=2.1", "hero": "t=7.5" }, "area": [25, 0, 40] }

@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>glyphkit · ASCII 字符渲染案例</title><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;background:#000;color:#cfd6ff;font:15px/1.7 "JetBrains Mono","DejaVu Sans Mono",monospace}
+main{max-width:760px;margin:40px auto;padding:0 20px}
+pre{color:#8d95c0;margin:0 0 24px}
+a{color:#ffe3b0;text-decoration:none}a:hover{text-shadow:0 0 8px #ff9a40}
+li{margin:10px 0;list-style:none}li::before{content:"> ";color:#5f6a9a}
+small{color:#8d95c0}
+</style></head>
+<body><main>
+<pre>
+ ####  #     #   # ####  #   #  #   # ###  #####
+#      #      # #  #   # #   #  #  #   #     #
+#  ##  #       #   ####  #####  ###    #     #
+#   #  #       #   #     #   #  #  #   #     #
+ ###   #####   #   #     #   #  #   # ###    #
+任意 Three.js 场景 → 全屏 ASCII 字符渲染
+</pre>
+<ul>
+<li><a href="./cases/dokkaebi/index.html">独脚鬼 ASCII 庭院</a> <small>第三人称动作 · 开放夜景 · 草 / 水 / 雨 / 技能</small></li>
+<li><a href="./cases/corridor/index.html">字符地牢</a> <small>第一人称 · 室内火把光 · 射击 / 蹚水 / 收集</small></li>
+<li><a href="./cases/sidescroll/index.html">字符横版</a> <small>侧视 2.5D 平台跳跃 · 金币 / 尖刺 / 河流</small></li>
+<li><a href="./cases/arena/index.html">字符竞技场</a> <small>俯视双摇杆射击 · 水池 / 木箱 / 油桶爆炸 · 由独立子代理只看文档做成</small></li>
+<li><a href="./cases/showcase/index.html">预设展示台</a> <small>不是游戏 · 11 种地表 / 7 种天气 / 21 种粒子特效自由组合，拖动旋转视角</small></li>
+<!-- new cases are inserted above this line by tools/new-case.mjs -->
+<li><a href="./tests/contract/card.html">渲染测试卡</a> <small>与游戏无关的渲染规则自检场景（?scene=full|upright|depth|bloom|shadow|cull &amp;cam=third|top|side|first|roll）</small></li>
+</ul>
+</main></body></html>
